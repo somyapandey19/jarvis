@@ -27,7 +27,7 @@ webbrowser – Opens websites in your default browser
 
 🚀 How to Run
 1. Clone the Repository
-git clone https://github.com/somyapandey19/jarvis-ai.git
+git clone https://github.com/somyapandey19/jarvis.git
 cd jarvis-ai
 
 2. Install Dependencies
